@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FShoping Bangladesh | Fashion Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FShoping <small>Bangladesh</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#why">Why us</a><a href="admin.html">Admin</a></nav>
+  <button class="cart-button" id="cartToggle">কার্ট <b id="cartCount">0</b></button>
+</header>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">NEW COLLECTION · 2026</p><h1>স্টাইল হোক<br><em>আপনার পরিচয়।</em></h1>
+  <p>প্রতিদিনের ফ্যাশনে নতুনত্ব। পছন্দের পোশাক অর্ডার করুন সহজেই।</p>
+  <a class="primary-btn" href="#shop">এখনই শপিং করুন <span>→</span></a></div>
+  <div class="hero-art"><div class="hero-circle"></div><div class="hero-label">FASHION<br>FOR EVERY DAY</div><div class="hero-sticker">F<br><small>SHOP</small></div></div>
+</section>
+<section class="trust-row" id="why"><div>🚚 <b>সারা বাংলাদেশে ডেলিভারি</b></div><div>💳 <b>ক্যাশ অন ডেলিভারি</b></div><div>✓ <b>সহজ অর্ডার</b></div></section>
+<main id="shop" class="shop-section">
+  <div class="section-head"><div><p class="eyebrow">OUR COLLECTION</p><h2>নতুন কালেকশন</h2></div><span id="productTotal">পণ্য লোড হচ্ছে...</span></div>
+  <div class="filters"><button class="filter active" data-cat="সব">সব পণ্য</button><button class="filter" data-cat="পুরুষ">পুরুষ</button><button class="filter" data-cat="নারী">নারী</button><button class="filter" data-cat="অন্যান্য">অন্যান্য</button></div>
+  <div id="products" class="product-grid"><div class="loading">পণ্য লোড হচ্ছে...</div></div>
+</main>
+<footer><div class="brand"><span class="brand-mark">F</span><span>FShoping <small>Bangladesh</small></span></div><p>আপনার প্রতিদিনের ফ্যাশন গন্তব্য।</p><small>© 2026 FShoping Bangladesh</small></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>আপনার কার্ট</h3><button id="closeCart" class="icon-btn">✕</button></div><div id="cartItems"></div><div class="cart-bottom"><div class="total-line"><span>সর্বমোট</span><b id="cartTotal">৳০</b></div><button class="primary-btn full" id="checkoutBtn">অর্ডার সম্পন্ন করুন</button></div></aside>
+<div class="modal" id="checkoutModal"><div class="modal-card"><button class="icon-btn modal-close" id="closeCheckout">✕</button><p class="eyebrow">CHECKOUT</p><h2>অর্ডার নিশ্চিত করুন</h2><div id="checkoutSummary"></div>
+<form id="orderForm"><label>আপনার নাম<input name="name" required placeholder="সম্পূর্ণ নাম"></label><label>মোবাইল নম্বর<input name="phone" required inputmode="tel" pattern="01[0-9]{9}" placeholder="01XXXXXXXXX"></label><label>সম্পূর্ণ ঠিকানা<textarea name="address" required placeholder="বাসা/গ্রাম, উপজেলা, জেলা"></textarea></label><label>বিশেষ নির্দেশনা (ঐচ্ছিক)<textarea name="note" placeholder="সাইজ/রঙ বা ডেলিভারি সংক্রান্ত তথ্য"></textarea></label><button class="primary-btn full" type="submit">Cash on Delivery-তে অর্ডার দিন</button></form><p class="tiny">অর্ডার জমা হলে আমাদের পক্ষ থেকে যোগাযোগ করা হতে পারে।</p></div></div>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body></html>

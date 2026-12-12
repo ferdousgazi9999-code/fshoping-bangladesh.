@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin | FShoping Bangladesh</title><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">F</span><span>FShoping <small>Admin</small></span></a><a href="index.html">← Shop দেখুন</a></header>
+<main class="admin-wrap">
+<section id="loginPanel" class="login-card"><p class="eyebrow">SECURE ACCESS</p><h1>অ্যাডমিন লগইন</h1><p>শুধুমাত্র অনুমোদিত অ্যাডমিন প্রবেশ করতে পারবেন।</p><form id="loginForm"><label>ইমেইল<input name="email" type="email" required placeholder="admin@example.com"></label><label>পাসওয়ার্ড<input name="password" type="password" required></label><button class="primary-btn full">লগইন</button></form><p class="tiny" id="loginError"></p></section>
+<section id="dashboard" hidden>
+<div class="admin-title"><div><p class="eyebrow">STORE CONTROL</p><h1>অ্যাডমিন ড্যাশবোর্ড</h1></div><button id="logoutBtn" class="outline-btn">লগআউট</button></div>
+<div class="stats"><div><small>মোট অর্ডার</small><b id="statAll">০</b></div><div><small>নতুন অর্ডার</small><b id="statNew">০</b></div><div><small>মোট পণ্য</small><b id="statProducts">০</b></div></div>
+<div class="admin-tabs"><button class="tab active" data-tab="orders">অর্ডারসমূহ</button><button class="tab" data-tab="products">পণ্য ম্যানেজ</button></div>
+<section id="ordersTab"><div class="section-head"><h2>সাম্প্রতিক অর্ডার</h2><button id="refreshOrders" class="outline-btn">রিফ্রেশ</button></div><div id="ordersList" class="orders-list">লোড হচ্ছে...</div></section>
+<section id="productsTab" hidden><div class="section-head"><h2>পণ্য যোগ করুন</h2></div>
+<form id="productForm" class="product-form"><label>পণ্যের নাম<input name="name" required></label><label>দাম (৳)<input name="price" type="number" min="1" required></label><label>ক্যাটাগরি<select name="category"><option>পুরুষ</option><option>নারী</option><option>অন্যান্য</option></select></label><label>ছবির URL<input name="image" type="url" placeholder="https://..."></label><label class="wide">বিবরণ<textarea name="description"></textarea></label><button class="primary-btn">পণ্য সংরক্ষণ</button></form><div id="adminProducts" class="admin-products"></div></section>
+</section></main><div class="toast" id="toast"></div><script type="module" src="admin.js"></script></body></html>
